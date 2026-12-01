@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SitheloSisanda Plumbing | Based in Montclair, Durban</title>
+  <meta name="description" content="SitheloSisanda handles all plumbing work, from leaks and geysers to blocked drains. After-hours call-outs. Based in Montclair, Durban. Call 065 919 8190.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FFFFFF">
+  <!-- Empty data icon stops the browser requesting /favicon.ico -->
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Loader: shown only when this runs (never without JS). Ends on window load or after 4s at most; no minimum display time. -->
+  <script>
+  (function (h, w) {
+    h.classList.add('js', 'js-loading');
+    var rm = w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches, done = false;
+    var end = function () {
+      if (done) return;
+      done = true;
+      h.classList.add('loader-out');
+      if (!rm) h.classList.add('hero-in');
+      w.setTimeout(function () {
+        h.classList.remove('js-loading', 'loader-out');
+        var el = document.querySelector('.loader');
+        if (el) el.parentNode.removeChild(el);
+        var id = w.location.hash ? decodeURIComponent(w.location.hash.slice(1)) : '';
+        var t = id && document.getElementById(id);
+        if (t) t.scrollIntoView();
+      }, rm ? 0 : 400);
+    };
+    w.addEventListener('load', end);
+    w.setTimeout(end, 4000);
+  })(document.documentElement, window);
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+
+<!-- Loading screen: decorative (aria-hidden), hidden by CSS unless html.js-loading is set -->
+<div class="loader" aria-hidden="true">
+  <img class="loader-mark" src="assets/logo-mark.png" width="232" height="240" alt="">
+  <span class="loader-bar"></span>
+</div>
+
+<!-- Demo build: square-bracket items are placeholders. -->
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- 0. Demo notice -->
+<div class="demo-notice" role="note">
+  <p>Demo preview, not yet live.</p>
+</div>
+
+<!-- 1. Header -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><img src="assets/logo-header.png" alt="SitheloSisanda Plumbing" width="201" height="44"></a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" hidden>
+      <svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      <span class="visually-hidden menu-label">Open menu</span>
+    </button>
+
+    <nav class="primary-nav" id="primary-nav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#our-work">Our work</a></li>
+        <li><a href="#quote">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-primary header-quote" href="#quote">Request a quote</a>
+      <a class="btn btn-secondary header-call" href="tel:+27659198190"><span>Call <span class="tel">065 919 8190</span></span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <!-- 2. Hero -->
+  <!-- The photo is a decorative background behind the text (alt=""); the h1 labels the section. -->
+  <section class="hero" aria-labelledby="hero-title">
+    <picture class="hero-bg">
+      <img src="assets/hero.webp" width="1672" height="941" fetchpriority="high" decoding="async" alt="">
+    </picture>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1 id="hero-title">Whatever the plumbing problem, one call gets it sorted.</h1>
+        <p class="lead">Burst pipe, leaking geyser, blocked drain or a new bathroom: SitheloSisanda handles all kinds of plumbing work, from quick repairs to full installations.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#quote">Request a quote</a>
+          <a class="btn btn-secondary" href="tel:+27659198190"><span>Call <span class="tel">065 919 8190</span></span></a>
+        </div>
+        <p class="small">Or <a href="https://wa.me/27659198190" target="_blank" rel="noopener">WhatsApp us on <span class="tel">065 919 8190</span><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+        <p class="hero-facts"><span class="nowrap">After-hours call-outs</span> · <span class="nowrap">Level 1 B-BBEE</span> · <span class="nowrap">Established 2020</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Services -->
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Services</p>
+        <h2 id="services-title">All your plumbing, under one roof</h2>
+        <p>Some jobs can't wait and some can be planned. Either way, here's what we can help with.</p>
+      </div>
+
+      <ol class="service-grid">
+        <li class="service-card">
+          <span class="index-no" aria-hidden="true">01</span><h3>Leaks and burst pipes</h3>
+          <p>Repairs for burst, cracked and leaking pipes, so you can get your water back on and limit the damage.</p>
+        </li>
+        <li class="service-card">
+          <span class="index-no" aria-hidden="true">02</span><h3>Geyser repairs and replacements</h3>
+          <p>Leaking, tripping or no hot water? We repair, replace and install electric geysers.</p>
+        </li>
+        <li class="service-card">
+          <span class="index-no" aria-hidden="true">03</span><h3>Blocked drains</h3>
+          <p>Kitchen, bathroom and outside drains cleared, with the cause found so it doesn't keep coming back.</p>
+        </li>
+        <li class="service-card">
+          <span class="index-no" aria-hidden="true">04</span><h3>Leak detection</h3>
+          <p>We trace hidden leaks behind walls, under floors and underground that push up your water bill.</p>
+        </li>
+        <li class="service-card">
+          <span class="index-no" aria-hidden="true">05</span><h3>Taps, toilets and basins</h3>
+          <p>Dripping taps, running toilets and cracked basins repaired, replaced or newly fitted.</p>
+        </li>
+        <li class="service-card">
+          <span class="index-no" aria-hidden="true">06</span><h3>Bathroom and kitchen plumbing</h3>
+          <p>Plumbing for renovations and refits, from moving a basin to fitting out a whole new bathroom.</p>
+        </li>
+        <li class="service-card">
+          <span class="index-no" aria-hidden="true">07</span><h3>Heat pumps and solar geysers</h3>
+          <p>Lower-energy hot water options installed and connected to your existing system.</p>
+        </li>
+        <li class="service-card">
+          <span class="index-no" aria-hidden="true">08</span><h3>Water pressure problems</h3>
+          <p>Low or uneven pressure diagnosed, with pressure valves, pipework or pumps sorted.</p>
+        </li>
+        <li class="service-card">
+          <span class="index-no" aria-hidden="true">09</span><h3>Water tanks and pumps</h3>
+          <p>Backup water storage tanks and pressure pumps installed for water outages.</p>
+        </li>
+        <li class="service-card">
+          <span class="index-no" aria-hidden="true">10</span><h3>New builds and alterations</h3>
+          <p>Full plumbing for new homes, extensions and building alterations.</p>
+        </li>
+        <li class="service-card">
+          <span class="index-no" aria-hidden="true">11</span><h3>Commercial plumbing</h3>
+          <p>Repairs, installations and maintenance for offices, shops, restaurants and other business premises.</p>
+        </li>
+        <!-- Not a service: closes the 4-column and 2-column grids so no row is left with a gap -->
+        <li class="service-more">
+          <h3>Something else?</h3>
+          <p>Don't see your job listed? Ask us.</p>
+          <a class="btn btn-light" href="#quote">Request a quote</a>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 4. Emergency -->
+  <section class="section band-dark" id="emergency" aria-labelledby="emergency-title">
+    <div class="container grid split-6-6">
+      <div>
+        <h2 id="emergency-title">Plumbing emergency?</h2>
+        <p>Burst pipe, no water or a blocked drain that can't wait? We do after-hours call-outs. Call or WhatsApp us on <span class="tel">065 919 8190</span>.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary btn-block-m" href="tel:+27659198190"><span>Call <span class="tel">065 919 8190</span></span></a>
+          <a class="btn btn-ghost-dark btn-block-m" href="https://wa.me/27659198190" target="_blank" rel="noopener"><span>WhatsApp&nbsp;<span class="tel">065 919 8190</span><span class="visually-hidden"> (opens in a new tab)</span></span></a>
+        </div>
+      </div>
+      <div class="tips">
+        <h3>While you wait</h3>
+        <ul class="tip-list">
+          <li>Turn off the water at the main stopcock, which is usually near the water meter or where the pipe enters the property.</li>
+          <li>If the geyser is leaking, switch it off at its isolator switch or at the distribution board.</li>
+          <li>Move valuables and electrical items away from the water, and don't touch wet electrical points.</li>
+          <li>Take a few photos of the problem. They help us understand it when you call.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. How it works -->
+  <section class="section" id="how-it-works" aria-labelledby="how-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">No guesswork, just three clear steps</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-node" aria-hidden="true">1</span>
+          <h3>Tell us what's going on</h3>
+          <p>Call, send a WhatsApp or fill in the quote form. Tell us what's happening and where you are. A photo or short video helps a lot.</p>
+        </li>
+        <li class="step">
+          <span class="step-node" aria-hidden="true">2</span>
+          <h3>Get a clear quote</h3>
+          <p>We'll ask a few questions and, if we need to see it, arrange a time to assess the job. You'll know what needs doing and what it will cost before any work starts.</p>
+        </li>
+        <li class="step">
+          <span class="step-node" aria-hidden="true">3</span>
+          <h3>We fix it properly</h3>
+          <p>We do the work, test it, tidy up and explain what we've done, so you know the problem is dealt with.</p>
+        </li>
+      </ol>
+      <div class="section-cta">
+        <p>Start with step one</p>
+        <a class="btn btn-primary" href="#quote">Request a quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Why choose us -->
+  <section class="section section-alt" id="why-us" aria-labelledby="why-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Why choose us</p>
+        <h2 id="why-title">Plumbing done the way you'd want it done</h2>
+        <p>Getting a plumber into your home or business takes trust. Here's what you can expect from SitheloSisanda.</p>
+      </div>
+      <ul class="trust-grid">
+        <li class="trust-item">
+          <h3>One call, any plumbing job</h3>
+          <p>From a dripping tap to a full installation, you don't need a different plumber for every problem.</p>
+        </li>
+        <li class="trust-item">
+          <h3>Level 1 <span class="nowrap">B-BBEE</span>, 100% <span class="nowrap">black-owned</span></h3>
+          <p>SitheloSisanda is a 100% <span class="nowrap">black-owned</span> business with Level 1 <span class="nowrap">B-BBEE</span> status.</p>
+        </li>
+        <li class="trust-item">
+          <h3>Established in 2020</h3>
+          <p>SitheloSisanda was established in November 2020 and is based in Montclair, Durban.</p>
+        </li>
+        <li class="trust-item">
+          <h3>The price before the work</h3>
+          <p>We explain the job and the cost up front, so there are no surprises when the work is done.</p>
+        </li>
+        <li class="trust-item">
+          <h3>Straight answers</h3>
+          <p>We tell you what's wrong, what your options are, and what we'd recommend, in plain language.</p>
+        </li>
+        <li class="trust-item">
+          <h3>Respect for your space</h3>
+          <p>We work tidily and clean up afterwards.</p>
+        </li>
+      </ul>
+      <div class="section-cta">
+        <a class="btn btn-primary" href="#quote">Request a quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Recent work (client-supplied photos; captions describe only what is visible) -->
+  <section class="section" id="our-work" aria-labelledby="work-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Our work</p>
+        <h2 id="work-title">Recent jobs</h2>
+        <p>A few of our jobs.</p>
+      </div>
+      <ul class="job-grid">
+        <li class="job">
+          <figure>
+            <img src="assets/job-07-800.jpg" srcset="assets/job-07-400.jpg 300w, assets/job-07-800.jpg 600w"
+                 sizes="(min-width: 80em) 384px, (min-width: 64em) calc((100vw - 128px) / 3), (min-width: 48em) calc((100vw - 88px) / 2), calc(100vw - 40px)"
+                 width="600" height="800" loading="lazy" decoding="async" alt="">
+            <figcaption>Clearing a blocked sink</figcaption>
+          </figure>
+        </li>
+        <li class="job">
+          <figure>
+            <img src="assets/job-05-800.jpg" srcset="assets/job-05-400.jpg 300w, assets/job-05-800.jpg 600w"
+                 sizes="(min-width: 80em) 384px, (min-width: 64em) calc((100vw - 128px) / 3), (min-width: 48em) calc((100vw - 88px) / 2), calc(100vw - 40px)"
+                 width="600" height="800" loading="lazy" decoding="async" alt="">
+            <figcaption>Corroded sink waste fitting</figcaption>
+          </figure>
+        </li>
+        <li class="job">
+          <figure>
+            <img src="assets/job-06-800.jpg" srcset="assets/job-06-400.jpg 300w, assets/job-06-800.jpg 600w"
+                 sizes="(min-width: 80em) 384px, (min-width: 64em) calc((100vw - 128px) / 3), (min-width: 48em) calc((100vw - 88px) / 2), calc(100vw - 40px)"
+                 width="600" height="800" loading="lazy" decoding="async" alt="">
+            <figcaption>Loosening a corroded sink waste</figcaption>
+          </figure>
+        </li>
+        <li class="job">
+          <figure>
+            <img src="assets/job-04-800.jpg" srcset="assets/job-04-400.jpg 300w, assets/job-04-800.jpg 600w"
+                 sizes="(min-width: 80em) 384px, (min-width: 64em) calc((100vw - 128px) / 3), (min-width: 48em) calc((100vw - 88px) / 2), calc(100vw - 40px)"
+                 width="600" height="800" loading="lazy" decoding="async" alt="">
+            <figcaption>Basin waste and bottle trap</figcaption>
+          </figure>
+        </li>
+        <li class="job">
+          <figure>
+            <img src="assets/job-03-800.jpg" srcset="assets/job-03-400.jpg 300w, assets/job-03-800.jpg 600w"
+                 sizes="(min-width: 80em) 384px, (min-width: 64em) calc((100vw - 128px) / 3), (min-width: 48em) calc((100vw - 88px) / 2), calc(100vw - 40px)"
+                 width="600" height="800" loading="lazy" decoding="async" alt="">
+            <figcaption>Cleaning out a basin bottle trap</figcaption>
+          </figure>
+        </li>
+        <li class="job">
+          <figure>
+            <img src="assets/job-09-800.jpg" srcset="assets/job-09-400.jpg 300w, assets/job-09-800.jpg 600w"
+                 sizes="(min-width: 80em) 384px, (min-width: 64em) calc((100vw - 128px) / 3), (min-width: 48em) calc((100vw - 88px) / 2), calc(100vw - 40px)"
+                 width="600" height="800" loading="lazy" decoding="async" alt="">
+            <figcaption>Basin trap fitted to the waste pipe</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8. Quote form (DEMO: never sends or stores data) -->
+  <section class="section section-alt" id="quote" aria-labelledby="quote-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Contact</p>
+        <h2 id="quote-title">Request a quote</h2>
+        <p>Tell us a little about the job and we'll get back to you to talk it through. If it's urgent, rather call <a href="tel:+27659198190"><span class="tel">065 919 8190</span></a>.</p>
+      </div>
+
+      <div class="grid split-5-7 quote-grid">
+        <div class="form-panel">
+          <!-- No action, no method, no network: script.js prevents submission and only shows a demo message. -->
+          <form id="quote-form" novalidate aria-describedby="form-demo-note">
+            <p class="form-demo-note" id="form-demo-note"><span class="ph-tag">Demo</span> This demo form does not send or store anything.</p>
+
+            <div class="error-summary" id="error-summary" tabindex="-1" hidden>
+              <h3>Please check the following:</h3>
+              <ul></ul>
+            </div>
+
+            <div class="field">
+              <label for="f-name">Full name <span class="req">(required)</span></label>
+              <input id="f-name" type="text" autocomplete="name" required aria-describedby="f-name-error">
+              <p class="field-error" id="f-name-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="f-phone">Phone number <span class="req">(required)</span></label>
+              <p class="hint" id="f-phone-hint">So we can call you back about the job.</p>
+              <input id="f-phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="f-phone-hint f-phone-error">
+              <p class="field-error" id="f-phone-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="f-email">Email address</label>
+              <p class="hint" id="f-email-hint">Optional. Only if you'd like the quote by email.</p>
+              <input id="f-email" type="email" autocomplete="email" aria-describedby="f-email-hint f-email-error">
+              <p class="field-error" id="f-email-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="f-suburb">Suburb or area <span class="req">(required)</span></label>
+              <p class="hint" id="f-suburb-hint">Where is the job? E.g. suburb or town.</p>
+              <input id="f-suburb" type="text" autocomplete="address-level2" required aria-describedby="f-suburb-hint f-suburb-error">
+              <p class="field-error" id="f-suburb-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="f-service">What do you need help with? <span class="req">(required)</span></label>
+              <select id="f-service" required aria-describedby="f-service-error">
+                <option value="">Select one</option>
+                <option>Leak or burst pipe</option>
+                <option>Geyser</option>
+                <option>Blocked drain</option>
+                <option>Leak detection</option>
+                <option>Taps, toilets or basins</option>
+                <option>Bathroom or kitchen plumbing</option>
+                <option>Heat pump or solar geyser</option>
+                <option>Water pressure</option>
+                <option>Water tank or pump</option>
+                <option>New build or alteration</option>
+                <option>Commercial plumbing</option>
+                <option>Something else</option>
+              </select>
+              <p class="field-error" id="f-service-error" hidden></p>
+            </div>
+
+            <fieldset class="field choice-group" id="f-urgency" aria-describedby="f-urgency-error">
+              <legend>How urgent is it? <span class="req">(required)</span></legend>
+              <label class="choice"><input type="radio" name="urgency" value="urgent" required aria-describedby="f-urgency-error"> It's urgent</label>
+              <label class="choice"><input type="radio" name="urgency" value="days" aria-describedby="f-urgency-error"> In the next few days</label>
+              <label class="choice"><input type="radio" name="urgency" value="planning" aria-describedby="f-urgency-error"> I'm planning ahead</label>
+              <p class="field-error" id="f-urgency-error" hidden></p>
+            </fieldset>
+
+            <div class="field">
+              <label for="f-message">Tell us about the problem <span class="req">(required)</span></label>
+              <p class="hint" id="f-message-hint">What's happening, and when did it start? Any detail helps.</p>
+              <textarea id="f-message" rows="5" required aria-describedby="f-message-hint f-message-error"></textarea>
+              <p class="field-error" id="f-message-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="f-photos">Add photos <span class="req">(optional)</span></label>
+              <p class="hint" id="f-photos-hint">Photos help us understand the job before we call.</p>
+              <input id="f-photos" type="file" accept="image/*" multiple aria-describedby="f-photos-hint">
+            </div>
+
+            <fieldset class="field choice-group" id="f-contact" aria-describedby="f-contact-error">
+              <legend>How should we contact you? <span class="req">(required)</span></legend>
+              <label class="choice"><input type="radio" name="contact" value="phone" required aria-describedby="f-contact-error"> Phone call</label>
+              <label class="choice"><input type="radio" name="contact" value="whatsapp" aria-describedby="f-contact-error"> WhatsApp</label>
+              <label class="choice"><input type="radio" name="contact" value="email" aria-describedby="f-contact-error"> Email</label>
+              <p class="field-error" id="f-contact-error" hidden></p>
+            </fieldset>
+
+            <div class="field consent">
+              <label class="choice">
+                <input id="f-consent" type="checkbox" required aria-describedby="f-consent-error">
+                <span>I agree that SitheloSisanda may use the details I've provided to respond to my enquiry, as explained in the <a href="privacy.html">Privacy Policy</a>. <span class="req">(required)</span></span>
+              </label>
+              <p class="field-error" id="f-consent-error" hidden></p>
+            </div>
+
+            <button class="btn btn-primary btn-submit" type="submit" disabled>Send my quote request</button>
+            <noscript><p class="small">This demo form needs JavaScript to show its demo message. It never sends data.</p></noscript>
+            <p class="small">Prefer to talk? Call <a href="tel:+27659198190"><span class="tel">065 919 8190</span></a> or <a href="https://wa.me/27659198190" target="_blank" rel="noopener">send a WhatsApp to the same number<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <aside class="quote-aside" aria-labelledby="aside-title">
+          <h3 id="aside-title">Prefer to talk?</h3>
+          <a class="btn btn-secondary" href="tel:+27659198190"><span>Call <span class="tel">065 919 8190</span></span></a>
+          <ul class="aside-contacts small">
+            <li><a href="https://wa.me/27659198190" target="_blank" rel="noopener">WhatsApp <span class="tel">065 919 8190</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            <li><a href="mailto:info@sithelosisanda.co.za">Email info@sithelosisanda.co.za</a></li>
+          </ul>
+          <h3>What happens next</h3>
+          <ol class="next-list">
+            <li>Tell us what's going on</li>
+            <li>Get a clear quote</li>
+            <li>We fix it properly</li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 9. Footer -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <span class="footer-logo"><img src="assets/logo-full.png" alt="SitheloSisanda Plumbing" width="200" height="173"></span>
+      <p>All plumbing work, from quick repairs to full installations. Based in Montclair, Durban.</p>
+    </div>
+    <nav aria-labelledby="footer-links-title">
+      <h2 id="footer-links-title">Quick links</h2>
+      <ul class="footer-list">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#our-work">Our work</a></li>
+        <li><a href="#quote">Request a quote</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2>Get in touch</h2>
+      <ul class="footer-list">
+        <li>Phone: <a href="tel:+27659198190"><span class="tel">065 919 8190</span></a></li>
+        <li>WhatsApp: <a href="https://wa.me/27659198190" target="_blank" rel="noopener"><span class="tel">065 919 8190</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li>Email: <a href="mailto:info@sithelosisanda.co.za">info@sithelosisanda.co.za</a></li>
+        <li>Address: 31 Marvear Court, 80 Ronald Road, Montclair, KwaZulu-Natal, 4004</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-legal">
+    <p class="small">© 2026 SitheloSisanda. All rights reserved.</p>
+    <p class="small"><a href="privacy.html">Privacy Policy</a></p>
+    <p class="small credit">Designed by <a href="https://www.lmmediasolutions.co.za/" target="_blank" rel="noopener">LM Media Solutions<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</footer>
+
+<!-- Sticky mobile action bar (under 768px), text-only -->
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a class="btn btn-primary" href="tel:+27659198190">Call<span class="visually-hidden"> 065 919 8190</span></a>
+  <a class="btn btn-ghost-dark" href="https://wa.me/27659198190" target="_blank" rel="noopener">WhatsApp<span class="visually-hidden"> 065 919 8190 (opens in a new tab)</span></a>
+  <a class="btn btn-light" href="#quote">Quote</a>
+</nav>
+
+</body>
+</html>
