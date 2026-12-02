@@ -1,4 +1,4 @@
-/* SitheloSisanda Plumbing: site script. */
+/* StheloSisanda Plumbing: site script. */
 (function () {
   'use strict';
 
@@ -196,7 +196,7 @@
 
   // Builds the plain-text WhatsApp message. Empty optional fields are skipped.
   var buildMessage = function (d) {
-    var lines = ["Hi SitheloSisanda, I'd like a quote."];
+    var lines = ["Hi StheloSisanda, I'd like a quote."];
     var add = function (label, value) { if (value) lines.push(label + ': ' + value); };
     add('Name', d.name);
     add('Phone', d.phone);
