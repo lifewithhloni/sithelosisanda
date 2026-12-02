@@ -97,7 +97,9 @@
     });
   }
 
-  /* ---------- Quote form: client-side validation + demo message only ---------- */
+  /* ---------- Quote form: client-side validation, then WhatsApp hand-off ----------
+     Nothing is sent or stored by the site. On a valid submit, WhatsApp opens with a pre-filled
+     message and the visitor sends it themselves. */
   var form = document.getElementById('quote-form');
   if (!form) return;
 
@@ -190,25 +192,67 @@
     return node;
   };
 
-  var showDemoMessage = function () {
+  var WHATSAPP_NUMBER = '27659198190';
+
+  // Builds the plain-text WhatsApp message. Empty optional fields are skipped.
+  var buildMessage = function (d) {
+    var lines = ["Hi SitheloSisanda, I'd like a quote."];
+    var add = function (label, value) { if (value) lines.push(label + ': ' + value); };
+    add('Name', d.name);
+    add('Phone', d.phone);
+    add('Email', d.email);
+    add('Area', d.area);
+    add('Service', d.service);
+    add('How urgent', d.urgency);
+    add('Contact me by', d.contact);
+    add('The problem', d.problem);
+    return lines.join('\n');
+  };
+  var whatsAppUrl = function (message) {
+    return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
+  };
+
+  // Visible label text of the checked radio (e.g. "It's urgent"), not its internal value
+  var radioLabel = function (name) {
+    var checked = form.querySelector('input[name="' + name + '"]:checked');
+    return checked && checked.parentNode ? checked.parentNode.textContent.replace(/\s+/g, ' ').trim() : '';
+  };
+
+  var collect = function () {
+    return {
+      name: val('f-name'),
+      phone: val('f-phone'),
+      email: val('f-email'),
+      area: val('f-suburb'),
+      service: val('f-service'),
+      urgency: radioLabel('urgency'),
+      contact: radioLabel('contact'),
+      problem: val('f-message').replace(/\r\n?/g, '\n')
+    };
+  };
+
+  // Honest status: the request only reaches the business once the visitor taps send in WhatsApp
+  var showHandoff = function (url) {
     status.textContent = '';
-    status.appendChild(el('h3', '', 'Demo only – not sent'));
-    status.appendChild(el('p', '', 'This demo form does not send or store anything. The form has been cleared.'));
-    status.appendChild(el('p', 'small', 'On the live site, visitors would see:'));
-    var preview = el('div', 'preview ph');
-    preview.appendChild(el('p', 'preview-title', "Thanks, we've got your request."));
-    var body = el('p', '', "We'll be in touch using the contact method you chose. If it's urgent, please call ");
-    body.appendChild(el('span', 'tel', '065 919 8190'));
-    body.appendChild(document.createTextNode('.'));
-    preview.appendChild(body);
-    status.appendChild(preview);
+    status.appendChild(el('h3', '', 'Almost done'));
+    status.appendChild(el('p', '', 'WhatsApp should now be open with your details filled in. Tap send to get your request to us.'));
+    var p = el('p', 'small', "If WhatsApp didn't open: ");
+    var a = el('a', '', 'Open WhatsApp');
+    a.href = url;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.appendChild(el('span', 'visually-hidden', ' (opens in a new tab)'));
+    p.appendChild(a);
+    status.appendChild(p);
   };
 
   var attempted = false;
+  var handedOff = false;
 
   form.addEventListener('submit', function (e) {
     e.preventDefault(); // never submit: there is no action and no recipient
     attempted = true;
+    handedOff = false;
     status.textContent = '';
     var errors = validate();
     renderSummary(errors);
@@ -216,13 +260,18 @@
       summary.focus();
       return;
     }
-    form.reset();          // clear entered data; nothing is kept anywhere
+    var url = whatsAppUrl(buildMessage(collect()));
+    window.open(url, '_blank', 'noopener'); // inside the submit handler, so it counts as a user gesture
     attempted = false;
-    showDemoMessage();
+    handedOff = true;
+    // Values are kept (not reset) so the visitor can retry or correct them; they exist only in this page.
+    showHandoff(url);
   });
 
-  // Re-check a field as the user corrects it, after a first submit attempt
+  // Re-check a field as the user corrects it, after a first submit attempt.
+  // After a hand-off, editing any field clears the status so its link never carries outdated details.
   var recheck = function (e) {
+    if (handedOff) { handedOff = false; status.textContent = ''; }
     if (!attempted) return;
     var wrapper = e.target.closest('.field');
     rules.forEach(function (rule) {

@@ -43,8 +43,6 @@
   <span class="loader-bar"></span>
 </div>
 
-<!-- Demo build: square-bracket items are placeholders. -->
-
 <a class="skip-link" href="#main">Skip to main content</a>
 
 
@@ -316,7 +314,7 @@
     </div>
   </section>
 
-  <!-- 8. Quote form (DEMO: never sends or stores data) -->
+  <!-- 8. Quote form (WhatsApp hand-off: the site never sends or stores data) -->
   <section class="section section-alt" id="quote" aria-labelledby="quote-title">
     <div class="container">
       <div class="section-head">
@@ -327,10 +325,8 @@
 
       <div class="grid split-5-7 quote-grid">
         <div class="form-panel">
-          <!-- No action, no method, no network: script.js prevents submission and only shows a demo message. -->
-          <form id="quote-form" novalidate aria-describedby="form-demo-note">
-            <p class="form-demo-note" id="form-demo-note"><span class="ph-tag">Demo</span> This demo form does not send or store anything.</p>
-
+          <!-- No action, no method, no network: script.js validates, then opens WhatsApp with a pre-filled message for the visitor to send. -->
+          <form id="quote-form" novalidate>
             <div class="error-summary" id="error-summary" tabindex="-1" hidden>
               <h3>Please check the following:</h3>
               <ul></ul>
@@ -398,11 +394,7 @@
               <p class="field-error" id="f-message-error" hidden></p>
             </div>
 
-            <div class="field">
-              <label for="f-photos">Add photos <span class="req">(optional)</span></label>
-              <p class="hint" id="f-photos-hint">Photos help us understand the job before we call.</p>
-              <input id="f-photos" type="file" accept="image/*" multiple aria-describedby="f-photos-hint">
-            </div>
+            <p class="form-note">Have photos of the problem? You can send them in the WhatsApp chat after you tap send.</p>
 
             <fieldset class="field choice-group" id="f-contact" aria-describedby="f-contact-error">
               <legend>How should we contact you? <span class="req">(required)</span></legend>
@@ -420,8 +412,8 @@
               <p class="field-error" id="f-consent-error" hidden></p>
             </div>
 
-            <button class="btn btn-primary btn-submit" type="submit" disabled>Send my quote request</button>
-            <noscript><p class="small">This demo form needs JavaScript to show its demo message. It never sends data.</p></noscript>
+            <button class="btn btn-primary btn-submit" type="submit" disabled>Send my request on WhatsApp<span class="visually-hidden"> (opens WhatsApp in a new tab)</span></button>
+            <noscript><p class="small">Please call or WhatsApp us on 065 919 8190.</p></noscript>
             <p class="small">Prefer to talk? Call <a href="tel:+27659198190"><span class="tel">065 919 8190</span></a> or <a href="https://wa.me/27659198190" target="_blank" rel="noopener">send a WhatsApp to the same number<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
 
             <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
